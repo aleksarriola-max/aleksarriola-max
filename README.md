@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [Payment Networks Are Priced Like Toll Roads for a Reason](https://aleksarriola-max.github.io/#essay-120) · Nov 30
+- [Software Buyouts Live or Die on Retention](https://aleksarriola-max.github.io/#essay-119) · Nov 30
 - [Payback Period Is the Number Operators Actually Believe](https://aleksarriola-max.github.io/#essay-118) · Nov 29
-- [A Membership Price Is a Bet on Utilization](https://aleksarriola-max.github.io/#essay-117) · Nov 28
-- [Duplicate Payments Are a Controls Failure Before They Are Fraud](https://aleksarriola-max.github.io/#essay-116) · Nov 27
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"The way to get started is to quit talking and begin doing."*
-> — **Walt Disney**
+> *"Your time is limited, so don't waste it living someone else's life."*
+> — **Steve Jobs**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
