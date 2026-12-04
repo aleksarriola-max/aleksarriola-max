@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [A Skeptic Agent Is Worth Its Extra Cost](https://aleksarriola-max.github.io/#essay-123) · Dec 4
 - [Let the Solver Solve and the Model Explain](https://aleksarriola-max.github.io/#essay-122) · Dec 3
 - [No Signal Never Means Nobody](https://aleksarriola-max.github.io/#essay-121) · Dec 2
-- [Payment Networks Are Priced Like Toll Roads for a Reason](https://aleksarriola-max.github.io/#essay-120) · Nov 30
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"You may encounter many defeats, but you must not be defeated."*
-> — **Maya Angelou**
+> *"Strength does not come from winning. Your struggles develop your strengths."*
+> — **Arnold Schwarzenegger**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
