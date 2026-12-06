@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [Idempotency Is the Agent Property Nobody Demos](https://aleksarriola-max.github.io/#essay-125) · Dec 6
 - [Messy Exports Are the Real Input Format](https://aleksarriola-max.github.io/#essay-124) · Dec 5
 - [A Skeptic Agent Is Worth Its Extra Cost](https://aleksarriola-max.github.io/#essay-123) · Dec 4
-- [Let the Solver Solve and the Model Explain](https://aleksarriola-max.github.io/#essay-122) · Dec 3
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"I fear not the man who has practiced 10,000 kicks once, but I fear the man who has practiced one kick 10,000 times."*
-> — **Bruce Lee**
+> *"Discipline is the bridge between goals and accomplishment."*
+> — **Jim Rohn**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
