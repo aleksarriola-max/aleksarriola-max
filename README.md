@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"The dictionary is the only place that success comes before work."*
-> — **Vince Lombardi**
+> *"Success is no accident. It is hard work, perseverance, learning, studying, sacrifice, and most of all, love of what you are doing."*
+> — **Pelé**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
