@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [Selling Ice Cream in Winter Taught Me to Question the Premise](https://aleksarriola-max.github.io/#essay-132) · Dec 14
 - [Winning in One Day Was Mostly About What We Left Out](https://aleksarriola-max.github.io/#essay-131) · Dec 13
 - [Fallbacks Should Fail Loudly](https://aleksarriola-max.github.io/#essay-130) · Dec 12
-- [Small Models for Narrow Jobs](https://aleksarriola-max.github.io/#essay-129) · Dec 11
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"Nothing ever comes to one that is worth having except as a result of hard work."*
-> — **Booker T. Washington**
+> *"The man who moves a mountain begins by carrying away small stones."*
+> — **Confucius**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
