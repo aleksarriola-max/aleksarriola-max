@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [What I Noticed Across Fifteen Different Firms](https://aleksarriola-max.github.io/#essay-137) · Dec 18
 - [A Headline Metric Hides the Work That Earned It](https://aleksarriola-max.github.io/#essay-136) · Dec 17
 - [The Mid-Sized Voice Usually Moves More People](https://aleksarriola-max.github.io/#essay-135) · Dec 16
-- [Personas Are Hypotheses, Not Characters](https://aleksarriola-max.github.io/#essay-134) · Dec 16
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"Efficiency is doing things right; effectiveness is doing the right things."*
-> — **Peter Drucker**
+> *"It's not the daily increase but daily decrease. Hack away at the unessential."*
+> — **Bruce Lee**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
