@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [Awards Are Lagging Indicators](https://aleksarriola-max.github.io/#essay-140) · Dec 21
 - [My Marketing Classes Made My Finance Tools Usable](https://aleksarriola-max.github.io/#essay-139) · Dec 20
 - [What I Want to Have Shipped Before I Graduate](https://aleksarriola-max.github.io/#essay-138) · Dec 19
-- [What I Noticed Across Fifteen Different Firms](https://aleksarriola-max.github.io/#essay-137) · Dec 18
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"Productivity is never an accident. It is always the result of a commitment to excellence, intelligent planning, and focused effort."*
-> — **Paul J. Meyer**
+> *"Quality means doing it right when no one is looking."*
+> — **Henry Ford**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
