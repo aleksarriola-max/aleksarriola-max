@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [A Good Document for the Wrong Question](https://aleksarriola-max.github.io/#essay-185) · Dec 26
 - [Twenty People, One Reply Each](https://aleksarriola-max.github.io/#essay-171) · Dec 25
 - [Arithmetic You Can Rerun](https://aleksarriola-max.github.io/#essay-143) · Dec 24
-- [One day late](https://aleksarriola-max.github.io/essays/one-day-late/) · Dec 24
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"A leader is one who knows the way, goes the way, and shows the way."*
-> — **John C. Maxwell**
+> *"Leadership is not about being in charge. It is about taking care of those in your charge."*
+> — **Simon Sinek**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
