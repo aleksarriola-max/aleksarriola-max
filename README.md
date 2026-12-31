@@ -142,9 +142,9 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Latest writing
 
 <!--ESSAYS:START-->
+- [A Price With Five Witnesses](https://aleksarriola-max.github.io/#essay-187) · Dec 31
 - [Nomás Me Baño](https://aleksarriola-max.github.io/#essay-173) · Dec 30
 - [The Receipt Comes Before the Verdict](https://aleksarriola-max.github.io/#essay-172) · Dec 29
-- [Retailers Never Count](https://aleksarriola-max.github.io/#essay-186) · Dec 28
 <!--ESSAYS:END-->
 
 <sub>Updated daily from my [essay feed](https://aleksarriola-max.github.io/feed.xml) · [all essays](https://aleksarriola-max.github.io/#writing)</sub>
@@ -155,8 +155,8 @@ Reliability is a design choice, not a model upgrade. Most of what makes a system
 ### Quote of the Day
 
 <!--QUOTE:START-->
-> *"Management is doing things right; leadership is doing the right things."*
-> — **Peter Drucker**
+> *"It is better to lead from behind and to put others in front, especially when you celebrate victory."*
+> — **Nelson Mandela**
 <!--QUOTE:END-->
 
 <sub>Rotates daily via [GitHub Actions](.github/workflows/daily-quote.yml) from a [curated list](quotes.json) on risk, markets, persistence, and building.</sub>
